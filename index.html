@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cida Queiroz | Lash Design Studio</title>
+  <meta name="description" content="Welcoming, personalized eyelash extension services by Cida Queiroz. Explore lash styles, aftercare tips, and request an appointment." />
+  
+  <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Hidden SVG Gooey Filter for Organic Blob Cursor -->
+  <svg class="svg-filters" aria-hidden="true">
+    <defs>
+      <filter id="gooey-blob">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="14" result="blur" />
+        <feColorMatrix in="blur" mode="matrix" values="
+          1 0 0 0 0  
+          0 1 0 0 0  
+          0 0 1 0 0  
+          0 0 0 24 -9" result="goo" />
+        <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Minimal Top Navigation (5 Required Pages) -->
+  <header class="site-header">
+    <a href="index.html" class="brand-mark" aria-label="Cida Queiroz Home">
+  <img
+    src="assets/images/logocida.png"
+    alt="Cida Queiroz Logo"
+    class="brand-logo-img"
+  />
+</a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Cida</a></li>
+        <li><a href="services.html">Lash Styles &amp; Services</a></li>
+        <li><a href="experience.html">Client Experience</a></li>
+        <li><a href="resources.html">Blog &amp; Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Full-Screen Interactive Hero Section -->
+    <section class="hero-section" id="hero">
+      <!-- Subtle Animated Background Wave Lines -->
+      <svg class="hero-waves" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wave-line wave-1" d="M-100,260 C320,180 680,380 1540,220" />
+        <path class="wave-line wave-2" d="M-100,460 C420,540 880,320 1540,490" />
+        <path class="wave-line wave-3" d="M-100,640 C380,580 960,720 1540,600" />
+      </svg>
+
+      <!-- Base and revealed hero image layers -->
+      <div class="hero-media base-media" aria-hidden="true"></div>
+      <div class="hero-media reveal-media" id="revealLayer" aria-hidden="true"></div>
+
+      <!-- Interactive Organic Blob Canvas for Trailing Effect -->
+      <canvas id="blobCanvas" class="blob-canvas" aria-hidden="true"></canvas>
+
+      <!-- Hero Content with Parallax & Dynamic Contrast Layer -->
+      <div class="hero-content" data-parallax="18">
+        <p class="eyebrow">Lash Design Studio &bull; Hamilton, ON</p>
+        <h1 class="hero-title">Effortless Elegance,<br />Tailored to Your Eyes</h1>
+        <p class="hero-subtitle">
+          New to lashes? Bring me a screenshot, tell me the vibe, or come with no idea at all. I’ll help you find a look that feels like you.
+        </p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn btn-primary">Explore Lash Styles</a>
+          <a href="services.html#appointment-request" class="btn btn-secondary">Request an Appointment</a>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Social Icons -->
+      <div class="hero-socials" aria-label="Social Media Links">
+        <a href="https://www.instagram.com/cidaqueiroz.lashdesigner?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==" aria-label="Cida Queiroz on Instagram" title="Cida Queiroz on Instagram">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/13653843092" aria-label="WhatsApp Cida Queiroz" title="WhatsApp Cida Queiroz">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+    <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.763.461 3.484 1.336 5.004L2 22l5.164-1.355c1.469.8 3.121 1.223 4.867 1.223 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.82 14.184c-.242.68-1.402 1.301-1.93 1.383-.492.074-1.117.105-1.801-.113-.414-.133-.949-.313-1.629-.609-2.867-1.238-4.738-4.133-4.883-4.324-.145-.191-1.164-1.547-1.164-2.953 0-1.406.734-2.098.996-2.383.262-.285.57-.355.762-.355.191 0 .383.004.551.012.176.008.414-.066.648.496.242.582.828 2.02.902 2.168.074.148.121.32.023.516-.098.195-.148.32-.293.492-.145.172-.305.387-.438.52-.145.145-.297.301-.129.59.168.289.75 1.238 1.609 2.004 1.105.984 2.039 1.289 2.328 1.434.289.145.457.121.629-.074.172-.195.723-.844.918-1.133.195-.289.387-.242.652-.145.266.098 1.688.797 1.977.941.289.145.48.215.551.336.074.121.074.7-.168 1.379z"/>
+  </svg>
+</a>
+      </div>
+    </section>
+
+    <!-- Intro & Studio Philosophy Section -->
+    <section class="section-intro container">
+      <div class="section-header">
+        <span class="section-tag">Welcome</span>
+        <h2>Lashes that feel like you</h2>
+        <p>
+          Maybe you want a little definition; maybe you love a fuller look. I’ll look at your natural lashes with you and help you choose what feels right.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <span class="pillar-number">01</span>
+          <h3>Tell me what you like</h3>
+          <p>Tell me what you like—even if all you have is a saved photo. I’ll explain the options and help you choose.</p>
+        </article>
+
+        <article class="pillar-card">
+          <span class="pillar-number">02</span>
+          <h3>Comfort comes first</h3>
+          <p>I sanitize my tools between appointments, use disposable applicators, and check in so you can tell me if anything feels off.</p>
+        </article>
+
+        <article class="pillar-card">
+          <span class="pillar-number">03</span>
+          <h3>Easy aftercare</h3>
+          <p>I’ll share simple ways to care for your lashes at home, so your new set stays clean and comfortable.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Preview Callout Banner -->
+    <section class="section-cta container">
+      <div class="cta-box">
+        <div>
+          <h2>Not sure which lash style suits you best?</h2>
+          <p>Saved a lash photo you love? Bring it, and I’ll help you figure out which style might give you that look.</p>
+        </div>
+        <div class="cta-buttons">
+          <a href="experience.html" class="btn btn-primary">See Client Experience</a>
+          <a href="resources.html" class="btn btn-outline">Read Lash Care Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section-block" aria-label="Client Experience 3D Showcase">
+  <div class="section-header">
+    <span class="section-tag">Client Experience</span>
+    <h2>Studio Showcase</h2>
+    <p>
+      Maybe you’ll bring a screenshot from Instagram, or maybe you’ll just tell me the kind of look you have in mind. I’ll ask what you like, explain the styles, and help you choose.
+    </p>
+  </div>
+
+  <div
+    class="pov-carousel"
+    data-pov-carousel
+    data-auto-rotate="true"
+    data-interactive="true"
+    tabindex="0"
+    aria-roledescription="3D carousel"
+    aria-label="Client experience 3D showcase carousel"
+  >
+    <div class="pov-stage">
+      <div class="pov-world" data-pov-world>
+        <!-- 9 unique photo cards; spacing is calculated automatically by the carousel. -->
+        <figure class="pov-card" style="--i: 0;">
+          <img class="pov-media" src="assets/images/dep1.jpeg" alt="Client lash extensions, photo 1" />
+        </figure>
+        <figure class="pov-card" style="--i: 1;">
+          <img class="pov-media" src="assets/images/dep2.jpeg" alt="Client lash extensions, photo 2" />
+        </figure>
+        <figure class="pov-card" style="--i: 2;">
+          <img class="pov-media" src="assets/images/dep3.jpeg" alt="Client lash extensions, photo 3" />
+        </figure>
+        <figure class="pov-card" style="--i: 3;">
+          <img class="pov-media" src="assets/images/dep4.jpeg" alt="Client lash extensions, photo 4" />
+        </figure>
+        <figure class="pov-card" style="--i: 4;">
+          <img class="pov-media" src="assets/images/dep5.jpeg" alt="Client lash extensions, photo 5" />
+        </figure>
+        <figure class="pov-card" style="--i: 5;">
+          <img class="pov-media" src="assets/images/dep6.jpeg" alt="Client lash extensions, photo 6" />
+        </figure>
+        <figure class="pov-card" style="--i: 6;">
+          <img class="pov-media" src="assets/images/lash-client-closeup.jpeg" alt="Close-up of a completed eyelash extension set" />
+        </figure>
+        <figure class="pov-card" style="--i: 7;">
+          <img class="pov-media" src="assets/images/lash-client-portrait.jpeg" alt="Portrait showing a completed eyelash extension set" />
+        </figure>
+        <figure class="pov-card" style="--i: 8;">
+          <img class="pov-media" src="assets/images/lash_client_ash.jpeg" alt="Client portrait featuring eyelash extensions" />
+        </figure>
+      </div>
+    </div>
+  </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Consistent Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Cida Queiroz</p>
+        <p class="footer-note">Lash Design Studio &bull; Foundations of Digital Media LAB 2</p>
+      </div>
+      <div class="footer-details">
+        <p><strong>Location:</strong> Hamilton, ON</p>
+        <p><strong>Hours:</strong> Monday to Saturday, 9:00 AM–6:00 PM</p>
+        <p><strong>Contact:</strong> +1 365 384 3092</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
